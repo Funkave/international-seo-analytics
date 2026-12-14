@@ -18,7 +18,7 @@ CTR is a fraction calculated from total clicks / total impressions. Average URL 
 
 ## Expected sample results
 
-With the default two-day date window and 100-impression threshold, expect 6 output rows across 3 properties, totalling 930 impressions, 86 clicks and a zero-based position sum of 2,840. The English mobile group for November 1 combines 60 and 50 impressions into 110 impressions, 10 clicks and an average position of approximately 6.36.
+With the default two-day date window and 100-impression threshold, expect 6 output rows across 3 properties, totalling 930 impressions, 86 clicks and a zero-based position sum of 3,840. The English mobile group for November 1 combines 60 and 50 impressions into 110 impressions, 10 clicks and an average position of approximately 6.36.
 
 These are manually calculated expectations for the fictional sample. BigQuery execution has not yet been performed.
 
