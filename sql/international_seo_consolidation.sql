@@ -66,5 +66,5 @@ WHERE data_date = s.reporting_date
   AND NULLIF(TRIM(query), '') IS NOT NULL
   AND LOWER(search_type) = 'web'
 GROUP BY property_id, data_date, query, url, country, device
-HAVING SUM(impressions) >= CASE WHEN property_id = 'brand_c' THEN 0 ELSE 100 END
+HAVING impressions >= CASE WHEN property_id = 'brand_c' THEN 0 ELSE 100 END
 ORDER BY data_date, property_id, impressions DESC, query, url, country, device;
